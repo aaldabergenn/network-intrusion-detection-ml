@@ -1,0 +1,35 @@
+dataset:
+  path: data/kddcup.data_10_percent_corrected
+  names_path: data/kddcup.names
+  test_size: 0.2
+  random_state: 42
+
+preprocessing:
+  scaler: StandardScaler
+  missing_value_strategy: median
+
+models:
+  random_state: 42
+  output_dir: models
+
+supervised:
+  rf_n_estimators: [100, 200]
+  rf_max_depth: [10, 20, null]
+  rf_min_samples_split: [2, 5]
+  rf_min_samples_leaf: [1, 2]
+  cv_folds: 5
+  top_n_features: 10
+  severity_score_multiplier: 100
+
+unsupervised:
+  pca_components: 2
+  kmeans_max_k: 11
+  kmeans_min_k: 2
+  isolation_forest_contamination: 0.01
+  anomaly_top_n: 5
+  random_state: 42
+
+logging:
+  level: INFO
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  log_file: logs/ml4812.log

@@ -1,0 +1,14 @@
+# Large datasets and generated arrays
+data/*.npy
+data/kddcup.data*
+# Trained binary models
+models/
+# Logs, caches, Python environment
+logs/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
