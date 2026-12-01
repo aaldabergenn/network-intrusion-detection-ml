@@ -1,4 +1,4 @@
-# ML-4812 — Machine Learning and MLOps Practical Assignment 2024/2025
+# ML-4812 - Machine Learning and MLOps Practical Assignment 2024/2025
 
 ## Overview
 
@@ -38,7 +38,7 @@ Financial Services intrusion-detection scenario. The pipeline uses the **KDD Cup
 
 ## Dataset
 
-**KDD Cup 1999 — 10 % corrected subset** (~494 000 records, 41 features + label).
+**KDD Cup 1999 - 10 % corrected subset** (~494 000 records, 41 features + label).
 
 The raw dataset is **not included** in this public repository because of its size. Download it from the source:
 
@@ -87,7 +87,7 @@ Pinned versions known to work:
 Run the notebooks **in order** from the repository root. Each notebook must be
 executed with cleared output before submission.
 
-### Step 1 — Data Preparation
+### Step 1 - Data Preparation
 
 ```bash
 jupyter nbconvert --to notebook --execute 01_data_preparation.ipynb \
@@ -99,7 +99,7 @@ This step:
 - Encodes categoricals, scales features, derives the severity target
 - Saves processed `.npy` arrays and the fitted scaler to `data/` and `models/`
 
-### Step 2 — Supervised Regression (Task 1)
+### Step 2 - Supervised Regression (Task 1)
 
 ```bash
 jupyter nbconvert --to notebook --execute 02_supervised_regression.ipynb \
@@ -112,7 +112,7 @@ Produces:
 - Feature importance chart (`data/feature_importance.png`)
 - Saved model (`models/rf_regressor.joblib`)
 
-### Step 3 — Unsupervised Clustering (Task 2)
+### Step 3 - Unsupervised Clustering (Task 2)
 
 ```bash
 jupyter nbconvert --to notebook --execute 03_unsupervised_clustering.ipynb \
@@ -126,7 +126,7 @@ Produces:
 - Isolation Forest anomaly analysis
 - Saved models in `models/`
 
-### Step 4 — Run the inference script
+### Step 4 - Run the inference script
 
 ```bash
 # Demo record (normal HTTP traffic)
